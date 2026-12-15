@@ -1,0 +1,10 @@
+# Obsidian: share vault settings, keep per-device state out of git
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# OS clutter
+.DS_Store
+Thumbs.db
